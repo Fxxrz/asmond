@@ -1,0 +1,8 @@
+# Do not include local agent instructions/state in source archives.
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd] export-ignore
+[Aa][Gg][Ee][Nn][Tt][Ss].override.[Mm][Dd] export-ignore
+[Cc][Ll][Aa][Uu][Dd][Ee].[Mm][Dd] export-ignore
+[Gg][Ee][Mm][Ii][Nn][Ii].[Mm][Dd] export-ignore
+**/.codex/** export-ignore
+**/.claude/** export-ignore
+**/.cursor/** export-ignore
