@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.coverage
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.asmond.json
+# Private recordings must not enter source exports if the repository is chosen.
+asmond-record-*/
+
+# Local agent instructions and tool state are not project deliverables.
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].override.[Mm][Dd]
+[Cc][Ll][Aa][Uu][Dd][Ee].[Mm][Dd]
+[Gg][Ee][Mm][Ii][Nn][Ii].[Mm][Dd]
+.codex/
+.claude/
+.cursor/

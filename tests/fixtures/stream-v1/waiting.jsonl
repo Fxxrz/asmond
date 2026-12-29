@@ -1,0 +1,1 @@
+{"schema":1,"type":"recording_snapshot","timestamp":"2026-12-10T12:00:01.000Z","recording_schema":1,"mock":true,"state":"waiting","available":false,"reason":null,"interval_s":1.0,"stale_after_s":5.0,"sample_age_s":null,"sample":null}
